@@ -69,9 +69,11 @@ Los componentes consumen tokens semánticos (`color/bg/primary`) y no primitivos
 
 ### Evidencias Pregunta 1
 ![Inventario y Contraste](img/01-inventario-contraste.png)
-![Evidencia WebAIM](img/webaim-evidencia.png)
-![Variables y Alias](img/02-variables-figma.png)
-![Fundamentos Tokens](img/03-fundamentos-tokens.png)
+![WebAIM Contraste que Falla](img/falla.png)
+![WebAIM Contraste Corregido](img/corregido.png)
+![Variables y Alias en Figma](img/02-variables-figma.png)
+![Fundamentos Tokens Parte 1](img/03-fundamentos-tokens1.png)
+![Fundamentos Tokens Parte 2](img/03-fundamentos-tokens2.png)
 ![Prueba de Escalabilidad](img/04-prueba-escalabilidad.png)
 
 ---
@@ -109,9 +111,11 @@ Se redondea a `20, 24, 32 y 40 px` (y los interlineados a múltiplos de `4 px`) 
 | **Nombres de capa desordenados** | Confusión para el equipo de desarrollo. | Estandarizado como Component Set `Button`. |
 
 ### Evidencias Pregunta 2
-![Tipografía y Espaciado](img/05-tipografia-espaciado.png)
-![Component Set Button](img/07-component-button.png)
-![Prueba Auto Layout](img/08-prueba-autolayout.png)
+![Tipografía y Espaciado Parte 1](img/05-tipografia-espaciado1.png)
+![Tipografía y Espaciado Parte 2](img/05-tipografia-espaciado2.png)
+![Estilos de Texto y Efectos en Figma](img/06-estilos-figma.png)
+![Component Set Button - 12 Variantes](img/07-component-button.png)
+![Prueba de Auto Layout: Fixed vs. Hug](img/08-prueba-autolayout.png)
 
 ---
 
@@ -134,11 +138,11 @@ Se redondea a `20, 24, 32 y 40 px` (y los interlineados a múltiplos de `4 px`) 
 * **Layout en `Card` (Variante):** Cambiar entre `Vertical` y `Horizontal` modifica la dirección del Auto Layout, las proporciones de la imagen y el flujo del contenido, por lo que **sí requiere ser una variante**.
 
 ### Evidencias Pregunta 3
-![Component Input](img/09-component-input.png)
-![Component Card](img/10-component-card.png)
-![Prueba Anidamiento](img/11-prueba-anidamiento.png)
-![Pantalla Reservar Cita](img/12-pantalla-prueba.png)
-![Selection Colors](img/13-selection-colors.png)
+![Component Set Input - 5 Estados](img/09-component-input.png)
+![Component Set Card - 2 Layouts](img/10-component-card.png)
+![Prueba de Anidamiento](img/11-prueba-anidamiento.png)
+![Pantalla de Prueba: Reservar Cita](img/12-pantalla-prueba.png)
+![Verificación Selection Colors](img/13-selection-colors.png)
 
 ---
 
